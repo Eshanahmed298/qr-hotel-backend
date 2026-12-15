@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "seq": 1001
+  },
+  "settings": {
+    "name": "Dastarkhwan",
+    "tables": 12,
+    "tax": 5,
+    "publicUrl": "",
+    "requireApproval": true,
+    "cats": [
+      "Starters",
+      "Mains",
+      "Breads",
+      "Drinks",
+      "Desserts"
+    ],
+    "pinHash": "4fdab4cdf1f35cadc29e441b4454cd45:57c9ce35294af69db4b0943d9d616acc648dbbc628924f51f8dbcdd873051d01"
+  },
+  "menu": [
+    {
+      "id": "m1",
+      "cat": "Starters",
+      "name": "Chicken Malai Boti",
+      "desc": "Six pieces of creamy, charcoal-grilled chicken with mint chutney",
+      "price": 890,
+      "veg": false,
+      "tag": "Popular",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m2",
+      "cat": "Starters",
+      "name": "Seekh Kabab",
+      "desc": "Four spiced beef mince skewers, served with raita",
+      "price": 790,
+      "veg": false,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m3",
+      "cat": "Starters",
+      "name": "Samosa Chaat",
+      "desc": "Crushed samosa, chickpeas, yoghurt and tamarind",
+      "price": 320,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m4",
+      "cat": "Starters",
+      "name": "Aloo Tikki",
+      "desc": "Two crisp potato patties with green chutney",
+      "price": 280,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m5",
+      "cat": "Mains",
+      "name": "Chicken Karahi (half)",
+      "desc": "Tomato, ginger and green chilli, cooked in the wok. Serves 2",
+      "price": 1650,
+      "veg": false,
+      "tag": "Popular",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m6",
+      "cat": "Mains",
+      "name": "Mutton Karahi (half)",
+      "desc": "Slow-cooked on the bone with black pepper. Serves 2",
+      "price": 2450,
+      "veg": false,
+      "tag": "Spicy",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m7",
+      "cat": "Mains",
+      "name": "Chicken Biryani",
+      "desc": "Basmati rice layered with masala chicken and fried onion",
+      "price": 650,
+      "veg": false,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m8",
+      "cat": "Mains",
+      "name": "Beef Nihari",
+      "desc": "Overnight stew, served with ginger and lemon",
+      "price": 1150,
+      "veg": false,
+      "tag": "Chef's pick",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m9",
+      "cat": "Mains",
+      "name": "Daal Mash",
+      "desc": "Urad lentils with a garlic tarka",
+      "price": 550,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m10",
+      "cat": "Mains",
+      "name": "Palak Paneer",
+      "desc": "Spinach and paneer cooked with cumin and cream",
+      "price": 750,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m11",
+      "cat": "Breads",
+      "name": "Plain Naan",
+      "desc": "Fresh from the tandoor",
+      "price": 60,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m12",
+      "cat": "Breads",
+      "name": "Garlic Naan",
+      "desc": "Brushed with garlic butter",
+      "price": 120,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m13",
+      "cat": "Breads",
+      "name": "Tandoori Roti",
+      "desc": "Whole wheat",
+      "price": 40,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m14",
+      "cat": "Breads",
+      "name": "Lachha Paratha",
+      "desc": "Flaky and layered",
+      "price": 100,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m15",
+      "cat": "Drinks",
+      "name": "Sweet Lassi",
+      "desc": "Thick yoghurt drink, chilled",
+      "price": 280,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m16",
+      "cat": "Drinks",
+      "name": "Mint Margarita",
+      "desc": "Mint, lemon and soda",
+      "price": 320,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m17",
+      "cat": "Drinks",
+      "name": "Doodh Patti Chai",
+      "desc": "Strong milk tea, brewed on the stove",
+      "price": 180,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m18",
+      "cat": "Drinks",
+      "name": "Soft drink (345 ml)",
+      "desc": "Cola, lemon-lime or orange",
+      "price": 150,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m19",
+      "cat": "Desserts",
+      "name": "Gulab Jamun",
+      "desc": "Two warm milk dumplings in syrup",
+      "price": 250,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m20",
+      "cat": "Desserts",
+      "name": "Kheer",
+      "desc": "Slow-cooked rice pudding with cardamom and pistachio",
+      "price": 300,
+      "veg": true,
+      "tag": "Popular",
+      "avail": true,
+      "image": ""
+    },
+    {
+      "id": "m21",
+      "cat": "Desserts",
+      "name": "Gajar Halwa",
+      "desc": "Carrot halwa with khoya and almonds",
+      "price": 400,
+      "veg": true,
+      "tag": "",
+      "avail": true,
+      "image": ""
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "table": 1,
+      "items": [
+        {
+          "id": "m1",
+          "name": "Chicken Malai Boti",
+          "price": 890,
+          "qty": 1
+        }
+      ],
+      "note": "spicy more",
+      "pay": "Cash at table",
+      "sub": 890,
+      "tax": 45,
+      "total": 935,
+      "status": "served",
+      "createdAt": 1797244995737,
+      "updatedAt": 1797245012780
+    }
+  ],
+  "calls": []
+}
